@@ -3,3 +3,7 @@
 collada_urb fails, quick hack:
 
 `sudo ln -s /usr/include/eigen3/Eigen /usr/local/include/Eigen`
+
+opencv fails: quick hack:
+
+http://answers.opencv.org/question/7666/build-failure-244-unsupportedeigenmatrixfunctions/
