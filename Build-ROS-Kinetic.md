@@ -1,0 +1,5 @@
+[ROS Build instructions](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi)
+
+collada_urb fails, quick hack:
+
+`sudo ln -s /usr/include/eigen3/Eigen /usr/local/include/Eigen`
