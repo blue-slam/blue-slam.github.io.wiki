@@ -9,3 +9,5 @@ opencv fails: quick hack:
 http://answers.opencv.org/question/7666/build-failure-244-unsupportedeigenmatrixfunctions/
 
 Must use -j1 or use swap to build
+
+[Setup swap](http://raspberrypi.stackexchange.com/questions/70/how-to-set-up-swap-space)
